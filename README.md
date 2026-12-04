@@ -1,5 +1,23 @@
 ## ESP32 ESP-NOW Wireless Sensor Monitoring System
 
+
+
+
+## 🎥 Demo
+
+[![Watch Demo on YouTube](https://img.shields.io/badge/Watch%20Demo-YouTube-red?logo=youtube)](https://youtu.be/_sQol250fcQ)
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/Sasidu-Tech/ESP32-ESP-NOW-Wireless-Sensor-Monitor/blob/main/images/Dashboard/Dashboard%20(3).jpg" width="400">
+    </td>
+    <td align="center">
+      <img src="https://github.com/Sasidu-Tech/ESP32-ESP-NOW-Wireless-Sensor-Monitor/blob/main/images/Hardware/hardware%20(2).jpg" width="400">
+    </td>
+  </tr>
+</table>
+
 A wireless IoT sensor monitoring system using ESP32, ESP32-S3, DHT11, ESP-NOW, and LovyanGFX.
 
 Project Overview
